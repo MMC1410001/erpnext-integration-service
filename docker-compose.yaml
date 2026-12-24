@@ -1,0 +1,9 @@
+services:
+  fastapi-app:
+    build: .
+    container_name: fastapi-erp-lead
+    env_file:
+      - .env
+    ports:
+      - "8006:8006"
+    restart: always
